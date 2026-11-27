@@ -112,3 +112,19 @@ button,input,select,textarea{font:inherit}
 .reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.nav{padding:0 22px}.nav nav{display:none}.menu-btn{display:block}.section{padding:90px 22px}.hero{grid-template-columns:1fr;gap:35px}.hero-visual{min-height:470px}.work-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.split-section,.about-section,.contact-section{grid-template-columns:1fr;gap:50px}.process-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head>p{margin-top:25px}.footer{padding:25px 22px;gap:15px;flex-wrap:wrap}}
 @media(max-width:560px){.hero h1{font-size:48px}.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}.hero-visual{min-height:380px}.photo-frame{width:300px}.photo-orbit{width:350px;height:350px}.floating-card{display:none}.skills-grid,.process-grid{grid-template-columns:1fr}.skill-card{min-height:190px}.skill-card h3{margin-top:45px}.service-list div{grid-template-columns:35px 1fr}.service-list small{grid-column:2}.work-note{display:block}.work-note p{margin-top:10px}.footer p{width:100%}}
+
+
+.project-media.sample-four-landscape {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    overflow: hidden;
+}
+
+.project-media.sample-four-landscape video {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    display: block;
+}
